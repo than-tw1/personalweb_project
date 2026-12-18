@@ -1,7 +1,39 @@
+/* ฟอนต์จาก Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;600;800&family=JetBrains+Mono:wght@400;500&display=swap');
+
+/* ตั้งค่าพื้นฐาน: ขนาดกล่องนับรวม padding */
+*, *::before, *::after { box-sizing: border-box; }
+
+/* สีทั้งเว็บเก็บไว้ที่นี่ที่เดียว */
+:root {
+  --bg: #EDE6DA;
+  --card: #E4DBCC;
+  --ink: #1F1C18;
+  --muted: #6B6259;
+  --accent: #8A4B2A;
+}
+
 body {
-    background-color: #f6ddb1;
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Inter Tight", sans-serif;
+  line-height: 1.6;
 }
-h1 {
-    color: #2d30e6;
-    font-size: 48px;
+
+h1, h2, h3 { line-height: 1.15; }
+h1 { font-size: 48px; }
+h2 { font-size: 2.5rem; letter-spacing: -0.02em; }
+
+a { color: var(--accent); }
+
+/* การ์ดผลงาน */
+.card {
+  background: var(--card);
+  padding: 24px;
+  border-radius: 16px;
+  margin-bottom: 16px;
 }
+.card p { color: var(--muted); }
+
+/* ทาสก์บาร์: ตาของ Nathan เขียนต่อตรงนี้ */
