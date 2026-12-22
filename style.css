@@ -146,3 +146,35 @@ header h1 {
   margin: 0;
   font-size: 24px;
 }
+/* คำคมโผล่ตามเมาส์ (เฉพาะเครื่องที่มีเมาส์) */
+header {
+  z-index: 1;
+}
+@media (hover: hover) {
+  #hero {
+    position: relative;
+  }
+  .hero-title {
+    margin-top: auto;
+  }
+  .hero-quote {
+    position: absolute;
+    inset: 0;
+    margin: 0;
+    padding: 0 6vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--ink);
+    color: var(--bg);
+    font-family: inherit;
+    font-size: clamp(40px, 6vw, 88px);
+    font-weight: 500;
+    line-height: 1.05;
+    clip-path: circle(var(--r, 0px) at var(--x, 50%) var(--y, 50%));
+    transition: clip-path 0.15s ease-out;
+  }
+  #hero:hover .hero-quote {
+    --r: 220px;
+  }
+}
