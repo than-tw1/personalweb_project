@@ -51,7 +51,12 @@
 - [ ] **ใหม่:** ตอบ Claude ว่า `xau-trading-bot` คือโปรเจกต์อะไร
 - [ ] **ป้าย team (20 ธ.ค.):** งานที่ทำกับเพื่อนมีป้าย `●● team` ข้างป้าย Work/Project ตอนนี้คือ Gem Sort Bot และ Market IDS (ใส่ในแบบ F แล้ว ทำจริงในรอบ 7 ด้วย `<span class="tag team">`)
 - [ ] **ผลงานเดี่ยวในอนาคต:** Nathan จะทำเครื่องมือติดตามตลาดของตัวเอง แล้วใช้เป็นผลงานหลักสาย quant (Market IDS ยังเก็บไว้เป็นงานทีม)
-- [x] Market IDS: repo สาธารณะของทีมที่ https://github.com/nattawatplume/IDS_AI (บัญชีเพื่อน) ใส่ปุ่ม github ในแบบ F แล้ว บนการ์ดควรบอกว่าทำเป็นทีม และนายทำส่วนไหน
+- [ ] Market IDS: ยังไม่ใส่ลิงก์ repo (ตัดสินใจ 22 ธ.ค.) ใช้คำอธิบายกับสโคปนี้แทน
+  - สรุป: A crypto market monitor that compares live Binance trades with each coin's normal behaviour, then flags unusual activity.
+  - Scope 1: Turns public trade data into numbers every 10 seconds
+  - Scope 2: Scores each moment with rules, statistics and an AI model
+  - Scope 3: Shows alerts on a web dashboard, with the reason for each one
+  - My part: รอ Nathan บอกว่าทำส่วนไหน (ข้อมูล / ตรวจจับ / AI และวัดผล / dashboard และเอกสาร)
 - [ ] **เนื้อหาการ์ดซูม (Nathan เตรียม):** ทุกการ์ดต้องมี Scope 2-3 ข้อ และ My part (งานทีม) หรือ Role (งานเดี่ยว) ตอนนี้ใน mockup เป็นข้อความเดาใน [วงเล็บเหลี่ยม]
 - [ ] **Gem Sort Bot (ไม่มี repo, ตอบแล้ว 20 ธ.ค.):** การ์ดนี้ไม่มีปุ่ม github แต่ใส่แทนด้วย รูปผลงาน 1 รูป, ขอบเขตงาน 2-3 ข้อ, และรายการภาษา/ไลบรารี/ฮาร์ดแวร์ที่ใช้ (Nathan เตรียมรูปและข้อมูล)
 
@@ -84,6 +89,10 @@
 
 - [ ] ป๊อปอัพตอนเลื่อน
 - [ ] กังหันรวมผลงาน
+
+## ไอเดียที่พักไว้
+
+- เครื่องมือติดตามตลาดของตัวเอง ต่อยอดแนวคิดจาก Market IDS (เขียนโค้ดใหม่เอง) เริ่มจากกฎ + สถิติ ค่อยคุยหลังรอบ 12
 
 ## วิธีทำงานร่วมกัน
 
