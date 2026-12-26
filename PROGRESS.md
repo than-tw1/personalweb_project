@@ -21,7 +21,7 @@
 
 ## ตอนนี้อยู่ตรงไหน
 
-**รอบ 7: การ์ด Work & projects** แบ่งเป็น 3 ขั้น: 7.1 แถวเลื่อนแนวนอน + ป้าย team + ปุ่ม github (เสร็จแล้ว, Nathan, 22 ธ.ค.), 7.2 กระจกฝ้า (เสร็จแล้ว, Nathan, 26 ธ.ค.), 7.3 การ์ดซูม (กำลังทำ)
+**รอบ 7: การ์ด Work & projects** แบ่งเป็น 3 ขั้น: 7.1 แถวเลื่อนแนวนอน + ป้าย team + ปุ่ม github (เสร็จแล้ว, Nathan, 22 ธ.ค.), 7.2 กระจกฝ้า (เสร็จแล้ว, Nathan, 26 ธ.ค.), 7.3 การ์ดซูม (เสร็จแล้ว, Nathan เริ่ม Claude ทำต่อ, 26 ธ.ค.) **ต่อไป: รอบ 8 contact และ footer**
 
 ## ทำไปแล้ว
 
@@ -57,7 +57,7 @@
   - Scope 2: Scores each moment with rules, statistics and an AI model
   - Scope 3: Shows alerts on a web dashboard, with the reason for each one
   - My part: รอ Nathan บอกว่าทำส่วนไหน (ข้อมูล / ตรวจจับ / AI และวัดผล / dashboard และเอกสาร)
-- [ ] **เนื้อหาการ์ดซูม (Nathan เตรียม):** ทุกการ์ดต้องมี Scope 2-3 ข้อ และ My part (งานทีม) หรือ Role (งานเดี่ยว) ตอนนี้ใน mockup เป็นข้อความเดาใน [วงเล็บเหลี่ยม]
+- [ ] **เนื้อหาการ์ดซูม:** Scope ใส่ครบ 3 ใบแล้ว ยังขาด My part ของ Gem Sort Bot และ Market IDS (รอ Nathan บอก)
 - [ ] **Gem Sort Bot (ไม่มี repo, ตอบแล้ว 20 ธ.ค.):** การ์ดนี้ไม่มีปุ่ม github แต่ใส่แทนด้วย รูปผลงาน 1 รูป, ขอบเขตงาน 2-3 ข้อ, และรายการภาษา/ไลบรารี/ฮาร์ดแวร์ที่ใช้ (Nathan เตรียมรูปและข้อมูล)
 
 - [x] ทาสก์บาร์: `nav ul` เรียงแนวนอน, มีช่องห่าง, ไม่มีจุด, ฟอนต์ JetBrains Mono (Nathan, 20 ธ.ค.)
@@ -78,7 +78,7 @@
 - [x] วางชื่อทับบนรูป hero ด้วย `position: absolute` (Nathan, 22 ธ.ค.)
 - [x] คำคมโผล่ตามเมาส์บนรูป: `clip-path` + `main.js` (JavaScript ตัวแรก, ย้ายมาจากเฟส 2) (Nathan, 22 ธ.ค.)
 - [x] (Nathan, 22 ธ.ค.) รอบ 6: ทาสก์บาร์ติดด้านล่าง (sticky) แต่งให้เหมือนแบบ E + `scroll-behavior: smooth` ชั่วคราว
-- [ ] รอบ 7: **(เปลี่ยน)** การ์ดแถวเลื่อนแนวนอนด้วย CSS ล้วน (`display: flex`, `overflow-x: auto`, `scroll-snap-align: center`, padding ซ้ายขวาให้ใบแรก/ใบสุดท้ายอยู่กลางได้) + ปุ่ม github บนการ์ด + **เตรียมสไตล์กระจกฝ้า** 2 สถานะ: `.card` (ย่อ, จาง, `::after` + `backdrop-filter: blur`) กับ `.card.on` (เต็มขนาด, ลอยขึ้น, เงา) และ `transition` แบบเด้ง + **การ์ดซูม** ด้วย CSS ล้วน: การ์ดสูงคงที่, ซ้อน `.sum` กับ `.more` ด้วย `position: absolute`, `.card.on:hover` ขยาย `scale(1.08)` และสลับ `opacity` ให้ปุ่ม github อยู่ใน `.foot` ที่ไม่ขยับ
+- [x] รอบ 7 (26 ธ.ค.): **(เปลี่ยน)** การ์ดแถวเลื่อนแนวนอนด้วย CSS ล้วน (`display: flex`, `overflow-x: auto`, `scroll-snap-align: center`, padding ซ้ายขวาให้ใบแรก/ใบสุดท้ายอยู่กลางได้) + ปุ่ม github บนการ์ด + **เตรียมสไตล์กระจกฝ้า** 2 สถานะ: `.card` (ย่อ, จาง, `::after` + `backdrop-filter: blur`) กับ `.card.on` (เต็มขนาด, ลอยขึ้น, เงา) และ `transition` แบบเด้ง + **การ์ดซูม** ด้วย CSS ล้วน: การ์ดสูงคงที่, ซ้อน `.sum` กับ `.more` ด้วย `position: absolute`, `.card.on:hover` ขยาย `scale(1.08)` และสลับ `opacity` ให้ปุ่ม github อยู่ใน `.foot` ที่ไม่ขยับ
 - [ ] รอบ 8: contact และ footer (ปุ่มติดต่อเสร็จแล้ว)
 - [ ] รอบ 9: มือถือ
 - [ ] รอบ 10: เก็บรายละเอียดและขึ้นเว็บ

@@ -269,9 +269,38 @@ html {
 .track .card.on > * {
   filter: none;
 }
-.track .card.on > * {
-  filter: none;
-}
 .track {
+  padding-top: 40px;
   padding-bottom: 64px;
+}
+/* การ์ดซูม: สรุปกับรายละเอียดซ้อนกันในช่องเดียว ชี้แล้วสลับ */
+.info {
+  display: grid;
+}
+.sum,
+.more {
+  grid-area: 1 / 1;
+  transition: opacity 0.3s;
+}
+.more {
+  opacity: 0;
+}
+.more h4 {
+  margin: 16px 0 8px;
+}
+.more ul {
+  margin: 0;
+  padding-left: 20px;
+  color: var(--muted);
+}
+@media (hover: hover) {
+  .track .card.on:hover {
+    transform: scale(1.08);
+  }
+  .track .card.on:hover .sum {
+    opacity: 0;
+  }
+  .track .card.on:hover .more {
+    opacity: 1;
+  }
 }
