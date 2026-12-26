@@ -253,3 +253,25 @@ html {
 .repo:hover {
   background: var(--accent);
 }
+.track .card  {
+  transform: scale(0.92);
+  opacity: 0.6;
+  transition: transform 0.4s, opacity 0.4s;
+}
+.track .card.on {
+  transform: none;
+  opacity: 1;
+  box-shadow: 0 10px 30px rgba(31, 28, 24, 0.25);
+}
+.track .card > * {
+  filter: blur(3px);
+}
+.track .card.on > * {
+  filter: none;
+}
+.track .card.on > * {
+  filter: none;
+}
+.track {
+  padding-bottom: 64px;
+}
