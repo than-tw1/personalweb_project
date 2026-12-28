@@ -373,3 +373,37 @@ footer {
   opacity: 0;
   pointer-events: none;
 }
+
+/* Round 9: phones */
+.more-btn {
+  display: none;
+}
+@media (hover: none) {
+  .more-btn {
+    display: block;
+    align-self: flex-start;
+    min-height: 44px;
+    margin: 16px 0;
+    padding: 0 16px;
+    border: 1px solid var(--muted);
+    border-radius: 999px;
+    background: none;
+    color: var(--ink);
+    font-family: "JetBrains Mono", monospace;
+    font-size: 14px;
+  }
+  .card.open .sum {
+    opacity: 0;
+  }
+  .card.open .more {
+    opacity: 1;
+  }
+}
+nav {
+  border: 1px solid rgba(237, 230, 218, 0.3);
+}
+@media (max-width: 600px) {
+  #contact {
+    padding: 40px 24px;
+  }
+}

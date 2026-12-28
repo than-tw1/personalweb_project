@@ -40,3 +40,14 @@ track.addEventListener("scroll", function () {
 });
 
 mark(0);
+
+// more button on phones
+const moreButtons = document.querySelectorAll(".more-btn");
+
+moreButtons.forEach(function (button) {
+  button.addEventListener("click", function () {
+    const card = button.closest(".card");
+    const isOpen = card.classList.toggle("open");
+    button.textContent = isOpen ? "less ▴" : "more ▾";
+  });
+});
